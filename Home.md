@@ -7,7 +7,7 @@
 
 * #### To see how the game graphics were created click [here](https://github.com/alemigliore/PCTO_gameAbility/wiki/Graphics)
 * #### To see how the game code was written click [here](https://github.com/alemigliore/PCTO_gameAbility/wiki/Code)
-* #### To see how we managed to integrate the breath into the game click
+* #### To see how we managed to integrate the breath into the game click [here](https://github.com/alemigliore/PCTO_gameAbility/wiki/Blow)
 
 ***
 ***
